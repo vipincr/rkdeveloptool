@@ -1,2 +1,4 @@
-// the configured options and settings for RKDevelopTool_Mac
-#define PACKAGE_VERSION "@RKDevelopTool_Mac_PACKAGE_VERSION@"
+/* vrx vendoring note: upstream rkdeveloptool ships this file; our vendored
+ * copy missed it (the build failed at configure_file). The only macro any
+ * source file needs from it is PACKAGE_VERSION (main.cpp --VERSION). */
+#define PACKAGE_VERSION "0.1-vrx"

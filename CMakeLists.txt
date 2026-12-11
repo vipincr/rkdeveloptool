@@ -11,12 +11,12 @@ file (GLOB LOCAL_H_FILES *.h)
 set (HEADER_FILES ${HEADER_FILES} ${LOCAL_H_FILES})
 
 # Set your libusb path
-set (libusb_INCLUDE_DIR "/usr/local/Cellar/libusb/1.0.22/include/libusb-1.0/")
-set (libusb_STATIC "/usr/local/Cellar/libusb/1.0.22/lib/")
+set (libusb_INCLUDE_DIR "/opt/homebrew/include/libusb-1.0/")
+set (libusb_STATIC "/opt/homebrew/lib/")
 
 # Set your libiconv path
-set (libiconv_INCLUDE_DIR "/usr/local/opt/libiconv/include/")
-set (libiconv_STATIC "/usr/local/opt/libiconv/lib/")
+set (libiconv_INCLUDE_DIR "/opt/homebrew/opt/libiconv/include/")
+set (libiconv_STATIC "/opt/homebrew/opt/libiconv/lib/")
 
 cmake_minimum_required (VERSION 2.6)
 project (${PROJECT_NAME})
